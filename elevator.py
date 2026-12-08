@@ -1,4 +1,4 @@
-import DFA
+from DFA import DFA
 
 class ElevatorDFA(DFA):
     """
